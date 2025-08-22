@@ -1,0 +1,4 @@
+timeseries-flwr-app/
+venv311/
+__pycache__/
+*.pyc
